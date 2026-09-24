@@ -19,10 +19,24 @@
 Burası;
 - **Şems'in** Mevlana'yı yakmak için yola çıktığı ateştir.
 - **Saib-i Tebrizi'nin** "Sebk-i Hindi" (Hint Üslubu) ile kelimelere akıl almaz manalar yüklediği divandır.
-- **Sattar Han'ın (Serdar-ı Milli)** özgürlük uğruna kurşun sıktığı dar ve tozlu sokaklardır.
+- **Sattar Han'ın (Serdar-ı Milli)** ve **Bağır Han'ın** özgürlük uğruna kurşun sıktığı dar ve tozlu sokaklardır.
+- **Reşîdüddîn Fazlullah'ın** Reb'-i Reşîdî ile tarihin ilk üniversite kampüsünü kurduğu ilim başkentidir.
 - **Şehriyar'ın**, anadilinin hasretiyle Heydar Baba dağına dönüp ağladığı yerdir.
 
 Bu proje, bir şehrin salt tarihini değil, **medeni ruhunu (Geist)** dijital bir düzleme kopyalamayı (clone) amaçlar.
+
+```mermaid
+graph TD
+    T["💎 Firuze-i Tebriz Medeniyet Atlası"] --> E["📜 Felsefe & Edebiyat (Şems, Şehriyar, Saib, Katran, Hatâî)"]
+    T --> M["🕌 Mimari & Kentsel Doku (Gök Mescid, Ark, Çarşı, El Gölü)"]
+    T --> D["⚔️ Hürriyet & Direniş (Sattar Han, Zeyneb Paşa, Hıyabanî, 1978)"]
+    T --> S["🎨 Görsel Sanatlar & Minyatür (Behzâd, Sultan Muhammed, Halı)"]
+    T --> K["📖 Dil & Folklor (Kamus, Bayatılar, Çarşı Terminolojisi)"]
+    T --> B["🔬 Bilim & Akademi (Reb'-i Reşîdî, Câmiu't-Tevârîh, Tıp)"]
+    T --> MS["🎶 Musiki & Ses (Muğam, Âşık Geleneği, Ayrılık Şarkısı)"]
+    T --> G["🥘 Gastronomi (Tebriz Köftesi, Şiriniyat, Çayxana)"]
+    T --> V["🌐 Strateji & Gelecek (İpek Yolu 2.0, Urmiye Gölü, AI/NLP)"]
+```
 
 ---
 
@@ -32,18 +46,13 @@ Bu proje, bir şehrin salt tarihini değil, **medeni ruhunu (Geist)** dijital bi
 
 Tebriz'de kelimeler, bir kılıç kadar keskin, bir ipek kadar yumuşaktır. Tebriz Türkçesi (Azerbaycan diyalekti), sadece bir iletişim aracı değil, bir varoluş kalesidir.
 
-### 🖋️ Üstad Şehriyar'ın Feryadı
-Bir dilin, bir kültürün yok olma tehlikesine karşı bir şairin tek başına nasıl kalkan olabileceğinin en büyük kanıtı Şehriyar'dır. Onun *Heydar Baba'ya Selam* şiiri, sadece edebi bir eser değil, sosyolojik bir manifestodur. 
-
-> *"Türk'ün dili tek, sevgili istekli dilidir, / Özge dile katsan, bu asil dil ezilecektir."* — **Şehriyar**
-
-### 💎 Saib-i Tebrizi ve Hikmet Geleneği
-17. yüzyılın en büyük düşünür ve şairlerinden Saib-i Tebrizi, "Sebk-i Hindi" akımının zirvesidir. Aklı ve duyguyu birleştiren o muazzam üslubuyla, sadece şiir değil, bir hayat felsefesi inşa etmiştir.
-
-> *"Gönül yıkmak, Kabe'yi yetmiş kez yıkmaktan daha günahtır; zira Kabe'yi İbrahim, gönlü ise Allah yapmıştır."*
-
-### 🌹 Pervin E'tesami ve Münazara Sanatı
-Tebriz'in modern dönemdeki en güçlü kadın sesi olan Pervin E'tesami, toplumsal adalet ve etik temalarını sembolik tartışmalarla işlemiştir. Onun şiir tarzı ve felsefi duruşuna dair analize **[pervin_etesami.md](file:///g:/Diğer bilgisayarlar/Dizüstü Bilgisayarım/github repolarım/Firuze-i-Tebriz/02_divan-i-husran/pervin_etesami.md)** dosyasından ulaşabilirsiniz.
+- **Şems-i Tebrizi'nin Kırk Kuralı ve Felsefesi:** [sems-felsefesi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/01_makalat-i-sems/sems-felsefesi.md) & [kirk_kural.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/01_makalat-i-sems/kirk_kural.md) & [makalat_metin_tahlilleri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/01_makalat-i-sems/makalat_metin_tahlilleri.md)
+- **Üstad Şehriyar ve Heyder Baba:** [heyder_baba.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/heyder_baba.md)
+- **Saib-i Tebrizi ve Sebk-i Hindi:** [saib_ve_sebk-i-hindi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/saib_ve_sebk-i-hindi.md)
+- **Pervin E'tesami ve Münazara Sanatı:** [pervin_etesami.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/pervin_etesami.md)
+- **Katran Tebrizi:** [katran_tebrizi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/katran_tebrizi.md)
+- **Hümâm-ı Tebrizî:** [humam_tebrizi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/humam_tebrizi.md)
+- **Şah İsmail Hatâî:** [sah_ismail_hatai.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/02_divan-i-husran/sah_ismail_hatai.md)
 
 ---
 
@@ -51,22 +60,23 @@ Tebriz'in modern dönemdeki en güçlü kadın sesi olan Pervin E'tesami, toplum
 
 ![Architecture Banner](assets/banner_mimari.png)
 
-Eğer felsefe taşa dönüşseydi, adı **Tebriz** olurdu.
-
-- **Mescid-i Kebud (Gök Mescid):** 1465 yılında Karakoyunlu Hükümdarı Cihan Şah tarafından yaptırılan bu şaheser, "İslam'ın Firuzesi" olarak bilinir. 
-- **Erk-i Tebriz:** Tarih boyunca işgallere, depremlere ve top ateşlerine direnmiş, yaralı ama asla diz çökmemiş devasa kale. 
-- **Tebriz Kapalıçarşısı:** UNESCO Dünya Mirası olan bu pazar, dünyanın en büyük kapalı çarşısıdır. 
-- **Tebriz Tarihi Evleri:** Şehrin sivil mimarisini simgeleyen Behnam Evi, Meşrutiyet Evi ve Hariri Evi gibi eşsiz konakların detaylı analizi için **[tebriz_tarihi_evleri.md](file:///g:/Diğer bilgisayarlar/Dizüstü Bilgisayarım/github repolarım/Firuze-i-Tebriz/03_mimari-ve-hiclik/tebriz_tarihi_evleri.md)** dosyasını inceleyebilirsiniz.
+- **Mescid-i Kebud (Gök Mescid):** 1465 Karakoyunlu şaheseri firuze mozaikler. [gok_mescid.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/gok_mescid.md)
+- **Erk-i Tebriz (Ark Kalesi):** İşgallere direnen devasa kale. [ark_kalesi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/ark_kalesi.md)
+- **Tebriz Kapalıçarşısı:** UNESCO Dünya Mirası pazar kompleksi. [tebriz_kapal_carsisi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/tebriz_kapal_carsisi.md)
+- **Tebriz Tarihi Evleri:** Behnam Evi, Meşrutiyet Evi, Hariri Evi. [tebriz_tarihi_evleri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/tebriz_tarihi_evleri.md)
+- **El Gölü (Şah Gölü):** Su mimarisi ve Kaçar bahçe sanatı. [el_golu_sahgolu.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/el_golu_sahgolu.md)
+- **Tebriz Müzeleri ve Kentsel Arkeoloji:** Azerbaycan Müzesi ve Demir Çağı Müzesi. [tebriz_muzeleri_ve_arkeoloji.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/03_mimari-ve-hiclik/tebriz_muzeleri_ve_arkeoloji.md)
 
 ---
 
-## 🎨 III. Bölüm: Tebriz Minyatür Okulu ve Görsel Bellek
+## 🎨 III. Bölüm: Tebriz Minyatür Okulu ve Halı Sanatı
 
 ![Art Banner](assets/banner_sanat.png)
 
-Tebriz, Doğu resim sanatının (minyatür) kalbidir. 14. yüzyıldan itibaren İlhanlı, Akkoyunlu ve Safevi dönemlerinde gelişen **Tebriz Minyatür Okulu**, realizm ile mistisizmi aynı tuvalde buluşturmuştur.
-
-- **Sultan Muhammed (Nakkaşbaşı):** Şahname-i Şah Tahmasb'ın o meşhur tasvirlerini yapan ve resimde bir devrim gerçekleştiren baş üstadın hayatı ve üslubuna dair ayrıntılara **[sultan_muhammed.md](file:///g:/Diğer bilgisayarlar/Dizüstü Bilgisayarım/github repolarım/Firuze-i-Tebriz/06_sanat-i-nakka/sultan_muhammed.md)** dosyasından erişebilirsiniz.
+- **Kemâleddin Behzâd:** Doğu minyatürünün dâhisi ve Tebriz Okulu. [kemaleddin_bihzad_ve_tebriz.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/06_sanat-i-nakka/kemaleddin_bihzad_ve_tebriz.md)
+- **Sultan Muhammed (Nakkaşbaşı):** Şahname-i Şah Tahmasb'ın baş mimarı. [sultan_muhammed.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/06_sanat-i-nakka/sultan_muhammed.md)
+- **Tebriz Halı Motifleri ve Sembolizm:** Lâçek-Turunç, Dört Mevsim ve Raj disiplini. [tebriz_hali_motifleri_ve_sembolizmi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/06_sanat-i-nakka/tebriz_hali_motifleri_ve_sembolizmi.md)
+- **Hat ve Tezyinat:** [hat_ve_tezyinat.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/06_sanat-i-nakka/hat_ve_tezyinat.md)
 
 ---
 
@@ -74,103 +84,106 @@ Tebriz, Doğu resim sanatının (minyatür) kalbidir. 14. yüzyıldan itibaren �
 
 ![Revolution Banner](assets/banner_devrim.png)
 
-Tebriz her zaman direnişin kalesidir. 1905-1911 İran Meşrutiyet Devrimi'nde tüm ülke susarken Tebriz ayağa kalkmıştır. **Sattar Han** ve **Bağır Han**'ın önderliğindeki o direniş ruhu, "Hürriyet" kavramının bu topraklara ne kadar kanlı bir bedelle geldiğini gösterir. 
-
-- **Bağır Han (Salar-ı Milli):** Sattar Han ile birlikte direnişin askeri ve sivil savunma aklı olan Bağır Han'ın stratejik dehasına dair makaleye **[bagir_han.md](file:///g:/Diğer bilgisayarlar/Dizüstü Bilgisayarım/github repolarım/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/bagir_han.md)** dosyasından ulaşabilirsiniz.
-
----
-
-## 🌍 V. Bölüm: Seyyahların ve Tarihin Tanıklığında Tebriz
-
-Tebriz, yüzyıllar boyunca doğu ile batı arasındaki en büyük ticaret ve kültür köprüsü olmuştur. Seyyahların gözlemleri ve İpek Yolu'nun ticari tarihi hakkında detaylı belgelere **[10_seyyahlar-ve-tarih](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/10_seyyahlar-ve-tarih/)** dizininden ulaşabilirsiniz.
-
-- **Marco Polo (1271):** *"Tebriz, öyle büyük ve asil bir şehirdir ki, orada dünyanın her yerinden tüccarlar ve mallar bulursunuz."*
-- **İbn Battuta (1327):** *"Dünyanın en güzel çarşılarından biri olan Tebriz çarşısına girdim. Gördüğüm mücevherler karşısında gözlerim kamaştı."*
-- **Jean Chardin (17. yy):** *"Tebriz, Pers İmparatorluğu'nun en kudretli şehri ve Asya'nın en önemli ticaret merkezidir."*
+- **Sattar Han (Serdar-ı Milli):** [sattar_han.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/sattar_han.md)
+- **Bağır Han (Salar-ı Milli):** [bagir_han.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/bagir_han.md)
+- **Meşrutiyet Devrimi:** [mesrutiyet_devrimi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/mesrutiyet_devrimi.md)
+- **Şeyh Muhammed Hıyabanî ve Azadistan Hareketi:** [seyh_muhammed_hiyabani.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/seyh_muhammed_hiyabani.md)
+- **Zeyneb Paşa ve Kadın Direniş Teşkilatı:** [zeyneb_pasa.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/zeyneb_pasa.md)
+- **29 Behmen 1356 (1978) Tebriz Kıyamı:** [29_behmen_1978_tebriz_kiyyami.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/04_hurriyet-kivilcimlari/29_behmen_1978_tebriz_kiyyami.md)
 
 ---
 
-## 🏆 VI. Bölüm: Şehirlerin İlki (Firsts of Tabriz)
+## 🔬 V. Bölüm: Reb'-i Reşîdî, Bilim ve Evrensel Tarih (Yeni Modül)
 
-Tebriz, yeniliğin ve öncülüğün merkezidir. Basından eğitime, demokrasiden teknolojiye uzanan tarihi ilklerimize ilişkin ayrıntılı analize **[12_ilkler-sehri](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/12_ilkler-sehri/)** dizininden erişebilirsiniz.
-
-- **Matbaa:** İran'daki ilk modern matbaa (1811) burada kuruldu.
-- **Modern Eğitim:** İlk modern okul (Anjoman) ve ilk sağırlar/dilsizler okulu Tebriz'dedir.
-- **Demokrasi:** İlk belediye (Encümen) ve anayasal hareketin merkezi.
+- **Reb'-i Reşîdî Kampüsü:** Orta Çağın ilk uluslararası üniversite şehri. [reb_i_residi_universite_sehri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/13_reb-i-residi-ve-ilim/reb_i_residi_universite_sehri.md)
+- **Reşîdüddîn Fazlullah ve Câmiu't-Tevârîh:** İlk evrensel dünya tarihi. [rasideddin_fazlullah_ve_camiut_tevarih.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/13_reb-i-residi-ve-ilim/rasideddin_fazlullah_ve_camiut_tevarih.md)
+- **Tebriz Darüşşifaları ve Tıp Tarihi:** Klinik eğitim ve farmakoloji. [tebriz_tip_ve_eczacilik_tarihi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/13_reb-i-residi-ve-ilim/tebriz_tip_ve_eczacilik_tarihi.md)
 
 ---
 
-## 🪦 VII. Bölüm: Şairler Mezarlığı (Maqbaratoshoara)
-
-Tebriz, şairlerin ebedi istirahatgahıdır. 800 yıllık bu anıt mezarlığın tarihi ve burada metfun olan Khaqani, Asadi Tusi, Qatran Tabrizi ve Şehriyar gibi devlerin eserlerine **[11_sairler-mezarligi](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/11_sairler-mezarligi/)** dizininden ulaşabilirsiniz.
-
-- **Hakanî-i Şirvânî**, **Esedî Tûsî**, **Katran Tebrizî** ve son olarak **Üstad Şehriyar**, bu anıt mezarlıkta yan yana uyurlar. 
-
----
-
-## 🎶 VIII. Bölüm: Tebriz Musikisi ve Makamın Sırrı
+## 🎶 VI. Bölüm: Tebriz Musikisi ve Makamın Sırrı
 
 ![Music Banner](assets/banner_musiki.png)
 
-Tebriz, Doğu'nun en rafine müzik geleneklerinden biri olan **Azerbaycan Muğamı** ve halkın kalbinin attığı **Aşık Gelenekleri**'nin merkezidir. Ses, burada sadece bir melodi değil, ruhun sonsuzluğa açılan kapısıdır.
-
-### 🎶 Tebriz Türküleri ve Halk Ezgileri
-Tebriz'in dar sokaklarından yükselen "Küçelere Su Sepmişem"den "Sarı Gelin"e kadar uzanan o derin halk ezgileri, bu toprakların ortak vicdanıdır. Her bir türkü, bir hasretin veya bir kahramanlığın notalara dökülmüş halidir.
+- **Azerbaycan Muğam Sanatı:** [mugam_sanati.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/mugam_sanati.md)
+- **Âşık Geleneği ve Dastanlar:** [asik_gelenegi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/asik_gelenegi.md) & [tebriz_asik_havalari.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/tebriz_asik_havalari.md)
+- **Ali Selimi ve 'Ayrılık' Şarkısı:** [ali_selimi_ve_ayrilik.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/ali_selimi_ve_ayrilik.md)
+- **Geleneksel Enstrümanlar:** [enstrumanlar.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/enstrumanlar.md)
+- **Tebriz Türküleri:** [tebriz_turkuleri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/08_tebriz-musikisi/tebriz_turkuleri.md)
 
 ---
 
-## 🥘 IX. Bölüm: Tebriz Mutfak Kültürü (Gastronomi)
+## 🥘 VII. Bölüm: Tebriz Mutfak Kültürü (Gastronomi)
 
 ![Food Banner](assets/banner_mutfak.png)
 
-Tebriz mutfağı, bir mühendislik ve estetik harikasıdır. Dünyaca ünlü **Tebriz Köftesi**, sadece bir yemek değil, şehrin cömertliğinin ve zenginliğinin bir göstergesidir. 
-
-- **Şerbetler ve Baharatlar:** Gastronomi ontolojisinin temelini oluşturan şifalı Sekencebin, Tokhum-i Reyhan ve safran kullanımının felsefi altyapısı için **[serbetler_ve_baharatlar.md](file:///g:/Diğer bilgisayarlar/Dizüstü Bilgisayarım/github repolarım/Firuze-i-Tebriz/09_tebriz-mutfagi/serbetler_ve_baharatlar.md)** dosyasını okuyabilirsiniz.
-
----
-
-## 🖋️ X. Bölüm: Tebriz'in Şiir Atlası (Ruhun Sözlüğü)
-
-Tebriz, her bir sokağı bir şiir dizesi olan bir şehirdir. Burada şairler, sadece vezinle değil, şehrin ruhuyla yazarlar.
-
-### 📜 Nizami Ganjavi'den Bir Hikmet
-> *"Dünya bir bedendir, İran onun kalbidir / Kalbin en parlak cevheri ise Tebriz'in kendisidir."*
-
-### 📜 Khaghani'nin Feryadı
-> *"Ey kervan sâlar, yavaş sür, kervanda canım var / Tebriz yolunda dökülen her yaşta bin umudum var."*
-
-### 📜 Parvin E'tesami'nin Etik Çizgisi
-> *"Bilgi bir ışıktır, karanlık yolları aydınlatır / Tebriz'in çocukları, o ışıkla yarını kucaklar."*
-
-### 📜 Aşıkların Tellerinden
-> *"Sazım dillenir Tebriz bağında / Sözüm ballanır Heyder Dağı'nda / Kimsesiz değil bu toprak, bu vatan / Şems'in nuru yanar her ocağında."*
+- **Gastronomi Ontolojisi:** [gastronomi_ontolojisi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/09_tebriz-mutfagi/gastronomi_ontolojisi.md)
+- **Ünlü Lezzetler (Tebriz Köftesi):** [unlu_lezzetler.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/09_tebriz-mutfagi/unlu_lezzetler.md)
+- **Tebriz Tatlıları ve Şiriniyat:** [tebriz_tatlilari_ve_helvalari.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/09_tebriz-mutfagi/tebriz_tatlilari_ve_helvalari.md)
+- **Çayhane Kültürü ve Sofra Âdâbı:** [cayxana_kulturu_ve_sofra_adabi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/09_tebriz-mutfagi/cayxana_kulturu_ve_sofra_adabi.md)
+- **Şerbetler ve Baharatlar:** [serbetler_ve_baharatlar.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/09_tebriz-mutfagi/serbetler_ve_baharatlar.md)
 
 ---
 
-## 📁 XI. Ontolojik Klasör Mimarisi (Repo Yapısı)
+## 🌍 VIII. Bölüm: Seyyahlar, Tarih ve Diplomasi
+
+- **Evliya Çelebi Seyahatnamesinde Tebriz:** [evliya_celebi_tebrizde.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/10_seyyahlar-ve-tarih/evliya_celebi_tebrizde.md)
+- **Clavijo ve Venedik Elçileri:** [clavijo_ve_venedik_elcileri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/10_seyyahlar-ve-tarih/clavijo_ve_venedik_elcileri.md)
+- **İpek Yolu ve Ticaret:** [ipek_yolu_ve_ticaret.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/10_seyyahlar-ve-tarih/ipek_yolu_ve_ticaret.md)
+- **Seyyahnameler Külliyatı:** [seyyahnameler.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/10_seyyahlar-ve-tarih/seyyahnameler.md)
+
+---
+
+## 🪦 IX. Bölüm: Şairler Mezarlığı (Makberetü'ş-Şuara)
+
+- **Makberetü'ş-Şuara Anıtı:** [maqbaratoshoara.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/11_sairler-mezarligi/maqbaratoshoara.md)
+- **Hâkānî-i Şirvânî:** [hakan_i_sirvani_ve_tuhfetul_irakeyn.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/11_sairler-mezarligi/hakan_i_sirvani_ve_tuhfetul_irakeyn.md)
+- **Esedî-i Tûsî:** [esedi_tusi_ve_lugat_i_furs.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/11_sairler-mezarligi/esedi_tusi_ve_lugat_i_furs.md)
+- **Metfun Olan Şairler Listesi:** [mezardaki_sairler.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/11_sairler-mezarligi/mezardaki_sairler.md)
+
+---
+
+## 🏆 X. Bölüm: Şehirlerin İlki (İlkler Şehri)
+
+- **Medeniyet İlkleri:** [medeniyet_ilkleri.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/12_ilkler-sehri/medeniyet_ilkleri.md)
+- **Mirza Hasan Rüşdiye:** Yeni usul eğitimin babası. [mirza_hasan_rusdiye.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/12_ilkler-sehri/mirza_hasan_rusdiye.md)
+- **Tiyatro, Sinema ve Basın:** [tebriz_tiyatro_ve_sinema_tarihi.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/12_ilkler-sehri/tebriz_tiyatro_ve_sinema_tarihi.md)
+
+---
+
+## 🌐 XI. Bölüm: Gelecek Projeksiyonları ve Jeopolitik
+
+- **Gelecek Vizyonu (2026 - 2035):** [gelecek_vizyonu.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/07_stratejik-projeksiyonlar/gelecek_vizyonu.md)
+- **Urmiye Gölü Ekolojik Krizi:** [urmiye_golu_ekolojisi_ve_tebriz.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/07_stratejik-projeksiyonlar/urmiye_golu_ekolojisi_ve_tebriz.md)
+- **İpek Yolu 2.0 ve Zengezur Koridoru:** [ipek_yolu_koridoru_ve_jeopolitik.md](file:///g:/Di%C4%9Fer%20bilgisayarlar/Diz%C3%BCst%C3%BC%20Bilgisayar%C4%B1m/github%20repolar%C4%B1m/Firuze-i-Tebriz/07_stratejik-projeksiyonlar/ipek_yolu_koridoru_ve_jeopolitik.md)
+
+---
+
+## 📁 XII. Ontolojik Klasör Mimarisi (Repo Yapısı)
 
 Bu kod deposunun her bir klasörü, bir dervişin hücresi, bir şairin divanıdır:
 
 ```text
 Firuze-i-Tebriz/
-├── 01_makalat-i-sems/        # Şems-i Tebrizi'nin mistik öğretileri ve İşraki felsefesi
-├── 02_divan-i-husran/        # Tebrizli şairlerin (Şehriyar, Saib, Pervin Etesami) divanları
-├── 03_mimari-ve-hiclik/      # Gök Mescid'in geometrisi ve Erk kalesinin tarihi dokusu
-├── 04_hurriyet-kivilcimlari/ # Meşrutiyet Devrimi, Sattar Han ve sivil direniş belgeleri
-├── 05_kamus-u-ebedi/         # Tebriz Türkçesine özgü etimolojik sözlük ve dil bilimi
-├── 06_sanat-i-nakkaş/        # Tebriz minyatür okulu, halıcılık ve desen algoritmaları
-├── 07_stratejik-projeksiyonlar # Tebriz'in bölgesel geleceği ve kültürel diplomasi vizyonu
-├── 08_tebriz-musikisi/       # Muğam sanatı, Aşık geleneği ve enstrüman arşivi
-├── 09_tebriz-mutfagi/        # Gastronomi ontolojisi ve ünlü lezzetler kataloğu
-├── 10_seyyahlar-ve-tarih/    # Seyyahların gözünden Tebriz ve İpek Yolu ticareti
-├── 11_sairler-mezarligi/     # Makberetü'ş-Şuara anıtı ve metfun olan şairler
-├── 12_ilkler-sehri/          # Eğitim, basın, teknoloji ve belediyedeki tarihi ilkler
-└── README.md                 # Okumakta olduğunuz bu medeniyet manifestosu
+├── 01_makalat-i-sems/        # Şems-i Tebrizi'nin mistik öğretileri, 40 kural ve hermenötik
+├── 02_divan-i-husran/        # Tebrizli şairler (Şehriyar, Saib, Pervin, Katran, Hümâm, Hatâî)
+├── 03_mimari-ve-hiclik/      # Gök Mescid, Erk kalesi, Kapalıçarşı, El Gölü ve Müzeler
+├── 04_hurriyet-kivilcimlari/ # Sattar Han, Bağır Han, Hıyabanî, Zeyneb Paşa, 1978 Kıyamı
+├── 05_kamus-u-ebedi/         # Tebriz Türkçesi sözlüğü, deyimler, bayatılar, çarşı terminolojisi
+├── 06_sanat-i-nakka/         # Kemâleddin Behzâd, Sultan Muhammed, Halı motifleri ve hat sanatı
+├── 07_stratejik-projeksiyonlar # Gelecek vizyonu, Urmiye Gölü ekolojisi ve İpek Yolu 2.0
+├── 08_tebriz-musikisi/       # Muğam sanatı, Âşık havaları, Ali Selimi ve 'Ayrılık'
+├── 09_tebriz-mutfagi/        # Gastronomi ontolojisi, Tebriz tatlıları, çayhane kültürü
+├── 10_seyyahlar-ve-tarih/    # Evliya Çelebi, Clavijo, Venedik elçileri ve İpek Yolu
+├── 11_sairler-mezarligi/     # Makberetü'ş-Şuara anıtı, Hâkānî, Esedî Tûsî
+├── 12_ilkler-sehri/          # Mirza Hasan Rüşdiye, tiyatro, sinema, basın ve belediye
+├── 13_reb-i-residi-ve-ilim/  # Dünyanın ilk üniversite kampüsü, Câmiu't-Tevârîh ve tıp tarihi
+└── README.md                 # Medeniyet manifestosu ve ana rehber
 ```
 
 ---
 
-## 🚀 XII. Dijital Egemenlik ve Katkı Çağrısı
+## 🚀 XIII. Dijital Egemenlik ve Katkı Çağrısı
 
 Burası sadece bir yazılım projesi değil; yıkılmış, yağmalanmış ve unutturulmaya çalışılmış bir kültürün **dijital direniş hattıdır**. Bizim için her bir commit, bir taşın yerine konmasıdır.
 
@@ -178,7 +191,7 @@ Burası sadece bir yazılım projesi değil; yıkılmış, yağmalanmış ve unu
 
 ---
 
-**Firuze-i Tebriz Dijital Hafıza Mimarisi | Sürüm: Sonsuzluk (v1.8.0)**
+**Firuze-i Tebriz Dijital Hafıza Mimarisi | Sürüm: Medeniyet Zirvesi (v2.0.0)**  
 *Mescid-i Kebud'un gölgesinde, dijital çağın ortasında, hürriyet aşkıyla inşa edilmiştir.*
 
 > *"Gidersen Tebriz'e, selam söyle o toprağa, o taşa... Orada her zerre bir tarihtir, her nefes bir şiir, her ses bir muğam, her sofra bir berekettir."*
