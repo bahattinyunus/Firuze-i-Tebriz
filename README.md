@@ -195,3 +195,7 @@ Burası sadece bir yazılım projesi değil; yıkılmış, yağmalanmış ve unu
 *Mescid-i Kebud'un gölgesinde, dijital çağın ortasında, hürriyet aşkıyla inşa edilmiştir.*
 
 > *"Gidersen Tebriz'e, selam söyle o toprağa, o taşa... Orada her zerre bir tarihtir, her nefes bir şiir, her ses bir muğam, her sofra bir berekettir."*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
